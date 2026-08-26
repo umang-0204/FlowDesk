@@ -1,0 +1,13 @@
+# Environment configuration
+.env
+
+# Uploaded PDF files
+uploads/*
+!uploads/.gitkeep
+
+# Operating system & IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

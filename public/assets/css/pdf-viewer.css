@@ -1,0 +1,76 @@
+/* PDF Viewer & Embedded Detail Modal Styling */
+
+.viewer-modal-container {
+  max-width: 1200px;
+  width: 95vw;
+  height: 90vh;
+}
+
+.viewer-layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  height: 100%;
+  overflow: hidden;
+}
+
+.pdf-preview-frame {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background-color: #525659;
+}
+
+.viewer-sidebar {
+  background-color: var(--bg-surface);
+  border-left: 1px solid var(--border-color);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  overflow-y: auto;
+}
+
+.viewer-section-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.metadata-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  font-size: 0.875rem;
+}
+
+.metadata-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.metadata-label {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+}
+
+.metadata-value {
+  color: var(--text-primary);
+  font-weight: 500;
+  word-break: break-all;
+}
+
+@media (max-width: 850px) {
+  .viewer-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto;
+  }
+  .viewer-sidebar {
+    border-left: none;
+    border-top: 1px solid var(--border-color);
+    max-height: 250px;
+  }
+}
